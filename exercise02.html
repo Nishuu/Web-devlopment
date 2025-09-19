@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise-02</title>
+    <style>
+        p{
+            background-color: blue;
+            color: white;
+        }
+        p:first-child{
+            background-color: yellow;
+            color: red;
+        }
+        div p:nth-child(2){  /*This is another way to select*/
+            background-color:brown;
+        }
+        
+    </style>
+</head>
+<body>
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, ipsum.</p>
+        <p>This is para 2 of first div</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Veniam sed laboriosam at totam, fugiat odit.</p>
+    </div>
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, ipsum.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Veniam sed laboriosam at totam, fugiat odit.</p>
+    </div>
+</body>
+</html>

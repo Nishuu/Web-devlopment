@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS practise</title>
+    <style>
+        /*Child selector*/
+        div>p{
+            background-color: red;
+            color: antiquewhite;
+        }
+
+        /*Descendent selector*/
+        span p {
+            background-color: blue;
+            color: azure;
+        }
+        /*Universal selector*/
+        *{
+            margin:0;
+            padding: 0;
+        }
+        /*Pseudo selector*/
+        a:visited{
+            color: yellow;
+        }
+        a:active{  /*When we click it will get brown colour*/
+            background-color: brown;
+        }
+        a:hover{
+            background-color: blueviolet;
+        }
+        /* p:first-child{   --->>Converts first child's background colour black
+            /* background-color: black; */
+         
+        /*Attribute selector */
+        [data-color="blue"]{
+            color: blue;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div>This is our practise session for CSS.
+        <p>This para is inside div tag</p>
+        <p>This is second child</p>
+        <article>
+            <p>This is also inside div but not a direct child of div so it will not get the CSS</p>
+        </article>
+    </div>
+    <span>This is span.
+        <p>This para is inside span</p>
+        <article>
+            <p>This para is not a direct child of span but it got css because of descendent selector</p>
+        </article>
+    </span>
+    <a href="https://www.google.com">Go to Google</a>
+    <div data-color="blue">This is an example of attribute selector</div>
+</body>
+
+</html>
